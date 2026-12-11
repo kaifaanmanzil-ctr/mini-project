@@ -1,0 +1,6 @@
+{
+  "name": "ResolveX",
+  "description": "ResolveX — Enterprise Customer Complaint Escalation System built with Java 17, Swing, FlatLaf, JDBC, MySQL, JFreeChart, and a custom Singly Linked List.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
